@@ -2,9 +2,3 @@
 
 * **[[Home]]**
 * **[[Equipe]]**
-----
-**Projeto** :desktop_computer: 
-
-* **[[Dependências]]**
-* **[[Iniciando o sistema]]**
-* **[[Postmortem]]**
